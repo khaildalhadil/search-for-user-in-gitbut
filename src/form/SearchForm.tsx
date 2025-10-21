@@ -28,7 +28,7 @@ export default function SearchForm({userName, setUserName}: SearchFormProps) {
 
   return <form onSubmit={handelSearch} className="flex flex-col gap-3 w-full md:w-2/3 self-start p-10">
     <Label htmlFor="search" >GitHub Name</Label>
-    <Input type="text" id="serach" value={text} onChange={(e) =>setText(e.target.value)} className="w-full md:w-1/2 mr-10" placeholder="type your name in gitbut" />
+    <Input type="text" id="serach" value={text} onChange={(e) =>setText(e.target.value)} className="w-full md:w-1/2 mr-10" placeholder="type your name in githut" />
     <Button className="cursor-pointer w-full md:w-1/2">Search</Button>
   </form>
 }

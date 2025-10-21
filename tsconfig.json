@@ -6,12 +6,23 @@
   ],
   "compilerOptions": {
     "baseUrl": ".",
+    "strict": true,
+    "allowJs": true,
+    "esModuleInterop": true,
+    "jsx": "react-native",
+    "lib": ["esnext", "dom"],
+    "moduleResolution": "node",
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "target": "ESNext",
+    "types": ["react-native"],
     "paths": {
-        "@app/*": ["./app/*"],
-        "@assets/*": ["./assets/*"],
-        "@components/*": ["./components/*"],
-        "@styles/*": ["./styles/*"],
-        "@utils/*": ["./utils/*"]
+      "@app/*": ["./app/*"],
+      "@assets/*": ["./assets/*"],
+      "@components/*": ["./components/*"],
+      "@styles/*": ["./styles/*"],
+      "@utils/*": ["./utils/*"]
     }
   }
 }
